@@ -1,0 +1,17 @@
+# Streamlit UI Framework
+streamlit==1.39.0
+
+# Google Cloud SDKs
+google-cloud-vision==3.7.4
+google-cloud-translate==3.15.3
+google-auth==2.35.0
+
+# Image Handling
+Pillow==10.4.0
+
+# LLM Integration
+groq==0.10.0
+
+# Utilities
+protobuf==4.25.3
+requests==2.32.3

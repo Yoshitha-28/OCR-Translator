@@ -1,0 +1,82 @@
+# ============================================================
+# 🧠 Streamlit + Python + Google Cloud Project
+# ============================================================
+
+# --- Python Bytecode & Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environment ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter / IPython ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- Logs & System Files ---
+*.log
+.DS_Store
+Thumbs.db
+
+# --- Streamlit ---
+.streamlit/config.toml
+.streamlit/secrets.toml
+
+# --- Google Cloud Credentials ---
+*.json
+credentials.json
+service_account.json
+gcp_key.json
+
+GoogleKey.json
+
+# --- VSCode Settings ---
+.vscode/
+.settings/
+.history/
+*.code-workspace
+
+# --- Build & Distribution ---
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# --- PyInstaller ---
+*.spec
+
+# --- Testing / Coverage ---
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+htmlcov/
+
+# --- Node / Frontend (if using JS for UI components) ---
+node_modules/
+package-lock.json
+yarn.lock
+
+# --- Temporary / Cache ---
+*.tmp
+*.bak
+*.swp
+.cache/
+__pypackages__/
+
+# --- OS Generated ---
+ehthumbs.db
+desktop.ini
+
+# --- Other sensitive files ---
+apikey.txt
+.env
+.env.*
+token.json
+
+GoogleID.text
